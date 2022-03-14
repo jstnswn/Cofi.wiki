@@ -9,10 +9,10 @@
       * So that I can try again without needing to refill entries I entered valid data into
 
 ## Songs
-* **As an authorized or unauthorized user, I want to be able to browse and play songs**
+* **As an authorized or unauthorized user, I want to be able to browse songs**
   * From the dashboard page:
     * I would like to be able to see songs from other users. 
-    * I would like to see recommended newly uploaded songs from other users.
+    * I would like to see recommended and newly uploaded songs from other users.
       * So I can discover new music and be able to see what the site has to offer before signing up.
 * **As a authorized user, I would like a library page where I can find my own music and music that I have liked**
   * From the library (user profile) page:
@@ -32,7 +32,7 @@
       * So I have full control of the content I upload.
  
 ## Albums
-* **As an authorized or unauthorized user, I would like to be able to browse albums and see their song contents**
+* **As an authorized or unauthorized user, I would like to be able to browse albums and see its song contents**
   * From the dashboard page:
     * I would like to be able to see newly uploaded albums as well as the songs it contains.
     * I would like to see recommended albums as well as the songs it contains.
@@ -46,6 +46,7 @@
   * From the dashboard or library page:
     * I would like to be able to create a new album.
     * Upon creation, I would like to be able to title it, add album work, and have the option to add songs.
+    * Upon deletion, I would like all associated songs to be deleted as well.
       * So I can share my content with friends, and be able to organize my uploaded songs into an album.
 
 ## Likes
@@ -58,7 +59,7 @@
   * In the library page:
     * I would like to be able to filter songs by ones that I have previously liked.
     * I would like to be able to filter albums by ones that I have previously liked.
-      * So I can easily browse and resist content that I know I like. 
+      * So I can easily browse and revisit content that I know I like. 
 
 ## Player
 * **As an authorized user, I would like to see a song player that persists throughout the site**
