@@ -8,9 +8,10 @@
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password)
       * So that I can try again without needing to refill entries I entered valid data into
 
-* **Songs**:
+## Songs
+* **As a authorized or unauthorized user**:
   * From the dashboard page:
-    * I would like to be able to see songs from other users that I can click on and play. Once the song is playing I would like to be able to navigate the rest of the site while the song continues to play. 
+    * I would like to be able to see songs from other users that I can click on and play. 
     * I would like to see recommended newly uploaded songs from other users.
       * So I can discover new music and have the option to play music while performing other tasks.
   * From the library (user profile) page:
@@ -54,6 +55,8 @@
     * I would like to be able to filter albums by ones that I have previously liked.
       * So I can easily browse and resist content that I know I like. 
     
+* **Player**
+  * On any page:
   
 
 
