@@ -1,6 +1,6 @@
 # Database Schema
 
-## `Users`
+## `users`
 | Column Type  | Data Type | Details |
 | ------------- | ------------- | ------------- |
 | id  | integer  | primary key, unique, not null |
@@ -8,17 +8,15 @@
 | email  | string(256)  | not null, unique |
 | hashed_password  | string | not null |
 | created_at  | datetime | not null |
-| updated_at  | datetime | not null |
 
-## `Artists`
+## `artists`
 | Column Type  | Data Type | Details |
 | ------------- | ------------- | ------------- |
 | id  | integer  | primary key, unique, not null |
 | name  | string | not null |
 | created_at  | datetime | not null |
-| updated_at  | datetime | not null |
 
-## `Albums`
+## `albums`
 | Column Type  | Data Type | Details |
 | ------------- | ------------- | ------------- |
 | id  | integer  | primary key, unique, not null |
@@ -26,13 +24,12 @@
 | artist_id  | integer  | foreign key |
 | user_id  | integer  | foreign key |
 | image_url  | string  | |
-| like_count  | integer  | foreign key, not null, default 0 |
+| private  | boolean  | default False |
 | created_at  | datetime | not null |
-| updated_at  | datetime | not null |
-* `artist_id` references `Artists` table
-* `user_id` references `Users` table
+* `artist_id` references `artists` table
+* `user_id` references `users` table
 
-## `Songs`
+## `songs`
 | Column Type  | Data Type | Details |
 | ------------- | ------------- | ------------- |
 | id  | integer  | primary key, unique, not null |
@@ -42,12 +39,18 @@
 | album_id  | integer  | foreign key |
 | song_url  | string  | not null |
 | image_url  | string  | |
-| like_count  | integer  | default 0 |
 | track_number  | integer  | |
-| user_id  | integer  | foreign key, not null |
+| private  | boolean  | default False |
 | created_at  | datetime | not null |
-| updated_at  | datetime | not null |
-* `artistId` references `Artists` table
-* `userId` references `Users` table
-* 'albumId' references 'Albums' table
+* `artist_id` references `artists` table
+* `user_id` references `users` table
+* 'album_id' references 'albums' table
+
+## `song_likes`
+| Column Type  | Data Type | Details |
+| ------------- | ------------- | ------------- |
+| song_id  | integer  | foreign key |
+| user_from_id  | integer  | foreign key |
+* `song_id` references `songs` table
+* `user_from_id` references `users` table
 
