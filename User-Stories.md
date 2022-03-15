@@ -10,7 +10,7 @@
 
 ## Songs
 * **As an authorized or unauthorized user, I want to be able to browse songs**
-  * From the dashboard page:
+  * From the home page:
     * I would like to be able to see songs from other users. 
     * I would like to see recommended and newly uploaded songs from other users.
       * So I can discover new music and be able to see what the site has to offer before signing up.
@@ -20,7 +20,7 @@
     * I would like to be able filter songs by songs that I have previously liked.
       * So I can easily browse and play music that I have uploaded or liked.
 * **As a authorized user, I would to be able to upload, edit, and delete songs**
-  * From the dashboard or library page:
+  * From the home or library page:
     * I would like to be able to upload a new song.
     * I would like to be able to title the newly uploaded song.
     * I would like to be able to add associated artwork to the uploaded song.
@@ -33,7 +33,7 @@
  
 ## Albums
 * **As an authorized or unauthorized user, I would like to be able to browse albums and see its song contents**
-  * From the dashboard page:
+  * From the home page:
     * I would like to be able to see newly uploaded albums as well as the songs it contains.
     * I would like to see recommended albums as well as the songs it contains.
       * So I can discover new albums and see what the site has to offer before signing up.
@@ -43,7 +43,7 @@
     * I would like to be able to see the albums that I have previously created.
       * So I have one place on the site where I can easily browse my music library.
 * **As a authorized user, I would to be able to upload, edit, and delete Albums**
-  * From the dashboard or library page:
+  * From the home or library page:
     * I would like to be able to create a new album.
     * Upon creation, I would like to be able to title it, add album work, and have the option to add songs.
     * Upon deletion, I would like all associated songs to be deleted as well.
