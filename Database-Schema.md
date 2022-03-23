@@ -4,7 +4,7 @@
 | Column Type  | Data Type | Details |
 | ------------- | ------------- | ------------- |
 | id  | integer  | primary key, unique, not null |
-| username  | string(30) | not null, unique |
+| username  | string(35) | not null, unique |
 | email  | string(256)  | not null, unique |
 | hashed_password  | string | not null |
 | created_at  | datetime | not null |
@@ -13,14 +13,14 @@
 | Column Type  | Data Type | Details |
 | ------------- | ------------- | ------------- |
 | id  | integer  | primary key, unique, not null |
-| name  | string | not null |
+| name  | string(35) | not null |
 | created_at  | datetime | not null |
 
 ## `albums`
 | Column Type  | Data Type | Details |
 | ------------- | ------------- | ------------- |
 | id  | integer  | primary key, unique, not null |
-| title  | string(50)  | not null |
+| title  | string(35)  | not null |
 | artist_id  | integer  | foreign key |
 | user_id  | integer  | foreign key |
 | image_url  | string  | |
@@ -33,7 +33,7 @@
 | Column Type  | Data Type | Details |
 | ------------- | ------------- | ------------- |
 | id  | integer  | primary key, unique, not null |
-| title  | string(50)  | not null, default 'untitled' |
+| title  | string(35)  | not null, default 'untitled' |
 | user_id  | integer  | foreign key |
 | artist_id  | integer  | not null, foreign key |
 | album_id  | integer  | foreign key |
