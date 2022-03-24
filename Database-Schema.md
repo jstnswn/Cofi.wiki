@@ -54,3 +54,30 @@
 * `song_id` references `songs` table
 * `user_from_id` references `users` table
 
+## `album_likes`
+| Column Type  | Data Type | Details |
+| ------------- | ------------- | ------------- |
+| song_id  | integer  | foreign key |
+| from_user_id  | integer  | foreign key |
+* `album_id` references `albums` table
+* `from_user_id` references `users` table
+
+## `playlists`
+| Column Type  | Data Type | Details |
+| ------------- | ------------- | ------------- |
+| id  | integer  | primary key, unique, not null |
+| title  | string(35)  | not null |
+| user_id  | integer  | foreign key |
+| private  | boolean  | default False |
+| created_at  | datetime | not null |
+| image_url  | string(500)  |  |
+* `user_id` references `users` table
+
+## `playlist_songs`
+| Column Type  | Data Type | Details |
+| ------------- | ------------- | ------------- |
+| playlist_id  | integer  | foreign key |
+| song_id | integer  | foreign key |
+* `playlist_id` references `playlists` table
+* `song_id` references `songs` table
+
