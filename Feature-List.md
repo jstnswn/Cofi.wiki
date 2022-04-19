@@ -28,7 +28,7 @@
 
 ## Bonus Features:
 * Playlists
-* Group rooms (websockets)
-* Search
+* Custom Navigation
+
 
 
