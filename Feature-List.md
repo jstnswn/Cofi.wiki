@@ -20,6 +20,7 @@
 * Users can play a song in the song player
 * Users can pause, rewind, fast-forward, and skip songs
 * Users can change the song volume
+* Playing a song will automatically queue the entire album is a song belongs to an album
 
 ## Likes
 * Users can like Songs and Albums
