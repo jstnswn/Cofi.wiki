@@ -54,7 +54,7 @@
 ## `album_likes`
 | Column Type  | Data Type | Details |
 | ------------- | ------------- | ------------- |
-| song_id  | integer  | foreign key |
+| album_id  | integer  | foreign key |
 | from_user_id  | integer  | foreign key |
 * `album_id` references `albums` table
 * `from_user_id` references `users` table
