@@ -65,7 +65,6 @@
 | id  | integer  | primary key, unique, not null |
 | title  | string(35)  | not null |
 | user_id  | integer  | foreign key |
-| private  | boolean  | default False |
 | created_at  | datetime | not null |
 | image_url  | string(500)  |  |
 * `user_id` references `users` table
