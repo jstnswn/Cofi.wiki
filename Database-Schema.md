@@ -24,7 +24,6 @@
 | artist_id  | integer  | foreign key |
 | user_id  | integer  | foreign key |
 | image_url  | string  | |
-| private  | boolean  | default False |
 | created_at  | datetime | not null |
 * `artist_id` references `artists` table
 * `user_id` references `users` table
@@ -39,7 +38,6 @@
 | album_id  | integer  | foreign key |
 | song_url  | string  | not null |
 | image_url  | string  | |
-| private  | boolean  | default False |
 | created_at  | datetime | not null |
 * `artist_id` references `artists` table
 * `user_id` references `users` table
