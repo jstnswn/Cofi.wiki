@@ -39,7 +39,6 @@
 | album_id  | integer  | foreign key |
 | song_url  | string  | not null |
 | image_url  | string  | |
-| track_number  | integer  | |
 | private  | boolean  | default False |
 | created_at  | datetime | not null |
 * `artist_id` references `artists` table
